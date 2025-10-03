@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Anton&family=Bebas+Neue&family=Honk&family=Inter:ital,opsz@0,14..32;1,14..32&display=swap');
+
+body{
+    background-color: black;
+    color: white;
+}
+
+.banner{
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    display: block;
+}
+
+.cabecalho{
+    display: flex;
+    gap: 500px;
+    padding: 0 100px 0 10%;
+    -webkit-text-stroke: 2px rgb(255, 255, 255);
+    position: absolute;
+    top: 15px;
+    left: 50%;
+    transform: translate(-50%);
+    z-index: 10;
+    font-size: 40px;
+    font-family: "Alfa Slab One", serif;
+    font-weight: 400;
+}
+
+.sobre{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+}
+
+.instagram{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+}
+
+h1{
+    padding: 0 0 0 40%;
+    font-size: 40px;
+}
+
+h2{
+    padding: 2% 5% 1% 45%;
+    font-size: 25px;
+}
+
+.descricaoh2{
+    padding: 0 20% 20% 20%;
+    font-size: 20px;
+}
+
+.botao{
+    display: flex;
+    color: aliceblue;
+    font-size: 30px;
+    padding: 1% 4% 1% 4%;
+    position: absolute;
+    top: 90%;
+    border: 2px solid;
+    border-radius: 8px;
+    justify-content: center;
+    text-decoration: none;
+    margin-left: 40%;
+}
+
+footer{
+    font-size: 23px;
+    padding: 20px 20px 20px 40%;
+    background-color: brown;
+}

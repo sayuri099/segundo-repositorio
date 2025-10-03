@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Anton&family=Bebas+Neue&family=Honk&family=Inter:ital,opsz@0,14..32;1,14..32&display=swap');
+
+body{
+    background-color: black;
+    color: white;
+}
+
+.banner{
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    display: block;
+}
+
+.cabecalho{
+    color: white;
+    display: flex;
+    gap: 500px;
+    padding: 0 100px 0 10%;
+    -webkit-text-stroke: 2.5px rgb(0, 0, 0);
+    position: absolute;
+    top: 15px;
+    left: 50%;
+    transform: translate(-50%);
+    z-index: 10;
+    font-size: 40px;
+    font-family: "Alfa Slab One", serif;
+    font-weight: 400;
+    text-decoration: none;
+}
+
+.home{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+}
+
+.instagram{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+}
+
+h1{
+    padding: 0 0 0 38%;
+    font-size: 40px;
+}
+
+h2{
+    padding: 2% 5% 1% 40%;
+    font-size: 25px;
+}
+
+.descricao{
+    padding: 0 20% 20% 20%;
+    font-size: 23px;
+}
+
+.imagens{
+    display: flex;
+    align-items: center;
+    justify-items: center;
+    margin: 0% 25% 8% 25%;
+    position: absolute;
+    top: 780px;
+    gap: 200px;
+    
+}
+
+.imagemesquerda{
+    width: 200px;
+    height: auto;
+    
+}
+
+.imagemdireita{
+    width: 328px;
+    height: auto;
+
+}
+footer{
+    font-size: 23px;
+    padding: 20px 20px 20px 40%;
+    background-color: brown;
+    margin-top: 20%;
+}
